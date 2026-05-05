@@ -7,6 +7,7 @@ import StickyCTA from '@/components/ui/StickyCTA'
 import Hero from '@/components/sections/Hero'
 import TrustBar from '@/components/sections/TrustBar'
 import ServicesPreview from '@/components/sections/ServicesPreview'
+import GallerySection from '@/components/sections/GallerySection'
 import StorySection from '@/components/sections/StorySection'
 import MissionSection from '@/components/sections/MissionSection'
 import DoctorSection from '@/components/sections/DoctorSection'
@@ -37,6 +38,7 @@ export default async function HomePage({ searchParams }: Props) {
         <Hero config={config} />
         <TrustBar config={config} />
         <ServicesPreview config={config} />
+        <GallerySection config={config} />
         <StorySection config={config} />
         <MissionSection config={config} />
         <DoctorSection config={config} />

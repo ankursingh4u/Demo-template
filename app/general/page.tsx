@@ -1,4 +1,4 @@
-import type { Metadata } from 'next'
+﻿import type { Metadata } from 'next'
 import { buildClinicConfig } from '@/lib/clinic-config'
 import type { SearchParams } from '@/lib/types'
 import Navbar from '@/components/layout/Navbar'
@@ -10,6 +10,7 @@ import ServicesPreview from '@/components/sections/ServicesPreview'
 import DoctorSection from '@/components/sections/DoctorSection'
 import WhyChooseUs from '@/components/sections/WhyChooseUs'
 import Testimonials from '@/components/sections/Testimonials'
+import GallerySection from '@/components/sections/GallerySection'
 import BookingCTA from '@/components/sections/BookingCTA'
 import LocationSection from '@/components/sections/LocationSection'
 
@@ -34,6 +35,7 @@ export default async function GeneralPage({ searchParams }: Props) {
         <Hero config={config} />
         <TrustBar config={config} />
         <ServicesPreview config={config} />
+        <GallerySection config={config} />
         <DoctorSection config={config} />
         <WhyChooseUs config={config} />
         <Testimonials config={config} />
@@ -45,3 +47,4 @@ export default async function GeneralPage({ searchParams }: Props) {
     </>
   )
 }
+
