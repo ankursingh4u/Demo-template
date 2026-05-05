@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Start-Sleep -Seconds 8; Invoke-WebRequest -Uri \"http://localhost:3001?name=Sharma+Dental&city=Jaipur&type=dental&phone=919876543210\" -UseBasicParsing -TimeoutSec 10 | Select-Object -ExpandProperty StatusCode)",
+      "PowerShell(Invoke-WebRequest -Uri \"http://localhost:3001/dental?name=Sharma+Dental&city=Jaipur&phone=919876543210\" -UseBasicParsing -TimeoutSec 10 | Select-Object -ExpandProperty StatusCode; Invoke-WebRequest -Uri \"http://localhost:3001/skin\" -UseBasicParsing -TimeoutSec 10 | Select-Object -ExpandProperty StatusCode; Invoke-WebRequest -Uri \"http://localhost:3001/services?type=dental&name=Sharma+Dental&city=Jaipur&phone=919876543210\" -UseBasicParsing -TimeoutSec 10 | Select-Object -ExpandProperty StatusCode; Invoke-WebRequest -Uri \"http://localhost:3001/about?type=skin\" -UseBasicParsing -TimeoutSec 10 | Select-Object -ExpandProperty StatusCode; Invoke-WebRequest -Uri \"http://localhost:3001/contact?type=general\" -UseBasicParsing -TimeoutSec 10 | Select-Object -ExpandProperty StatusCode)",
+      "PowerShell($r = Invoke-WebRequest -Uri \"http://localhost:3001?name=Sharma+Dental&city=Jaipur&type=dental&phone=919876543210\" -UseBasicParsing -TimeoutSec 10; $r.Content | Select-String \"Sharma Dental\",\"Jaipur\",\"wa.me/919876543210\" | Select-Object -First 5)",
+      "PowerShell(taskkill *)"
+    ]
+  }
+}
